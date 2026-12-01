@@ -1,0 +1,30 @@
+# Projetores (HY300/Hotack, Xiaomi/Fengmi, Wanbo)
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+com.htc.luminaos | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.htc.htcsettings | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.softwinner.awlivetv | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.softwinner.miracastReceiver | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.softwinner.tcorrection | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.fengmi.projector.imaging | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.fengmi.platform | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.fengmi.Autopair | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.fengmi.fmsettings | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.fengmi.testsuite | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+android.autoinstalls.config.fomovie | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+uk.co.freeview.tifbridge | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+uk.co.freeview.mdsclient | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+uk.co.freeview.fvpconfigauth | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.droidlogic.ble | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.droidlogic.overlay | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.mft.rcupair | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.mtf.blereconnect | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.mtf.customization | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.mtf.tvsettingadapt | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.sdt.projector.observer | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.skyworth.superservice | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.skyworth.smallclient | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.oemservice | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.oem.qa | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+com.mft.producttest | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV
+android.autoinstalls.config.AMLSTBAndroid.device | protegido | sistema do projetor (imagem, foco, controle, configurações ou testes) | Free My TV

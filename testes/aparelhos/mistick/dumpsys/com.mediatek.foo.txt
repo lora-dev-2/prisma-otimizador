@@ -1,0 +1,8 @@
+Packages:
+  Package [com.mediatek.foo] (1a2b3c):
+    userId=1000
+    requested permissions:
+      android.permission.INTERNET
+    install permissions:
+      android.permission.INTERNET: granted=true
+    User 0: installed=true hidden=false

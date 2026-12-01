@@ -1,0 +1,2 @@
+app.prisma.tv
+com.netflix.ninja

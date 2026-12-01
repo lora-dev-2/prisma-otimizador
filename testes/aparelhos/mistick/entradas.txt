@@ -1,0 +1,2 @@
+com.mediatek.tvinput/.hdmi.HDMIInputService/HW2
+com.mediatek.tvinput/.hdmi.HDMIInputService/HW3

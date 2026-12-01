@@ -1,0 +1,9 @@
+Packages:
+  Package [com.xm.inputhelper] (1a2b3c):
+    userId=1000
+    requested permissions:
+      android.permission.INTERNET
+      android.permission.TV_INPUT_BUTTON
+    install permissions:
+      android.permission.INTERNET: granted=true
+    User 0: installed=true hidden=false

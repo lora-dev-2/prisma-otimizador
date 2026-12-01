@@ -1,0 +1,56 @@
+# TCL
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+com.tcl.magiconnectfree | desativar | espelhar a tela do celular (app da TCL) | Free My TV
+com.tcl.miracast | desativar | espelhar a tela (app da TCL) | Free My TV
+com.tcl.messagebox | desativar | mensagens da TCL | Free My TV
+com.tcl.usercenter | desativar | conta TCL | Free My TV
+com.tcl.exhibit | desativar | demonstração de loja | Free My TV
+com.tcl.hotelmenu | desativar | menu de hotel | Free My TV
+com.tcl.repairguide | desativar | guia de conserto | Free My TV
+com.tcl.ocean.instructions | desativar | manual | Free My TV
+com.tcl.logkit | desativar | registros de erro da TCL | Free My TV
+com.tcl.esticker | desativar | adesivos de propaganda | testado: TV TCL
+com.tcl.bi | desativar | estatísticas da TCL | testado: TV TCL
+com.tcl.appmarket2 | desativar | loja de apps da TCL | testado: TV TCL
+com.tcl.tvweishi | desativar | serviço de propaganda da TCL | testado: TV TCL
+com.tcl.tv | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.tvinput | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.sourcemananger | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.partnercustomizer | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.initsetup | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.tcl_bt_rcu_service | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.keycustomfunctionservice | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.framework.custom | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.rc.ota | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.versionUpdateApp | protegido | sistema da TCL (imagem, entradas, controle ou atualização) | testado: TV TCL
+com.tcl.ttvs | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tvos | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.systemserver | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.systemui.plugin | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.hearaid | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.dolby.android.audio.service | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.globalkeyoverlay | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.autopair | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.UpdatePeripheral | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.dashboard | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.suspension | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.providers.config | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.gamebar | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.airplay2 | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.mirakulo.astrotv.service | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.useragreement | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.factory.view | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.guard | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.t_solo | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.system.server | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.micmanager | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.keyhelp | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.settings | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.common.shortcutmenu | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.inputmethod.international | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.android.webview | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.wifi.resources.overlay | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.tv.tclhome_passive | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.waterfall.overseas | protegido | sistema da TCL (imagem, som, entradas, controle ou configurações) | Free My TV
+com.tcl.channelplus | protegido | fonte de canais da TV ao vivo (desativar deixa a tela preta) | Free My TV

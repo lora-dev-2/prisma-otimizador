@@ -1,0 +1,18 @@
+# Philips (TP Vision) e placas MediaTek
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+org.droidtv | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+org.droidtv.ambisvc | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+org.droidtv.ui.strings | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+org.droidtv.tv.packageinfo | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+org.droidtv.icp | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+org.droidtv.gel | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+org.droidtv.eum | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+com.mediatek.tv.service | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+com.mediatek.tvinput | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+com.mediatek.network | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+com.mediatek.wwtv.tvcenter | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+com.mediatek.wwtv.setupwizard | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+com.mediatek.tv.factory | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+mediatek.factorymenu.ui | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV
+com.tpv.xmic.ots.cms.client | protegido | sistema da TV (Ambilight, TV ao vivo, entradas, configuração ou menu de fábrica) | Free My TV

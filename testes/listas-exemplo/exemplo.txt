@@ -1,0 +1,11 @@
+# lista pequena só para os testes: pacote | tipo | motivo | fonte
+com.miui.tv.analytics | desativar | estatísticas da Xiaomi | teste
+com.xiaomi.statistic | desativar | estatísticas da Xiaomi | teste
+com.mitv.tvhome.mitvplus | desativar | canais de propaganda | teste
+com.mediatek.tv.retaildemo | desativar | demonstração de loja | teste
+com.google.android.katniss | opcional | assistente de voz | teste
+com.homwee.aipont | desativar | canais de propaganda | teste
+com.tcl.factory.view | desativar | (de propósito: cai na regra de menu de fábrica) | teste
+mitv.service | protegido | serviço do sistema da Xiaomi | teste
+com.xiaomi.android.tvsetup.partnercustomizer | protegido | desativar pode causar reset de fábrica | teste
+com.tcl.tv | protegido | TV ao vivo da TCL | teste

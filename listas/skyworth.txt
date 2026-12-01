@@ -1,0 +1,23 @@
+# Skyworth (VEON e outras marcas; MediaTek)
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+com.smartdevice.epopplayer | desativar | demonstração de loja | Free My TV
+com.coocaa.demonow.lightining | desativar | demonstração de loja | Free My TV
+com.smartdevice.recommendation | desativar | canais de propaganda (Coolita) | Free My TV
+com.smartdevice.livetv | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.livetv.overlay_SANLUX | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.bleconnectservice | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.duplebluetooth | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.myapp | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.setupwraith | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.aftersale | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.factory | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.dailymanage | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.global.service | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.dailyshortcut | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.service | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.dtv.icast | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.smartdevice.leanbacklauncher.customizer | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.mediatek.OledFuctionService | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.mediatek.android.boot.appsplashscreen | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV
+com.mediatek.android.leanbacklauncher.partnercustomizer | protegido | sistema da TV (TV ao vivo, controle, configuração ou menu de serviço) | Free My TV

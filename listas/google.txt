@@ -1,0 +1,27 @@
+# Google e Android: valem para todas as marcas
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+com.google.android.feedback | desativar | envio de comentários para o Google | testado: TV TCL e Mi TV Stick
+com.google.android.tv.bugreportsender | desativar | envio de relatórios de erro | testado: TV TCL e Mi TV Stick
+com.google.android.tvrecommendations | desativar | recomendações e propagandas na tela inicial | testado: TV TCL e Mi TV Stick
+com.android.printspooler | desativar | impressão (TV não imprime) | testado: TV TCL e Mi TV Stick
+com.android.gallery3d | desativar | galeria de fotos antiga | testado: TV TCL
+com.google.android.katniss | opcional | assistente de voz do Google: o botão do microfone para de funcionar | testado: TV TCL e Mi TV Stick
+com.android.hotwordenrollment.okgoogle | opcional | Ok Google por voz | Free My TV
+com.google.android.marvin.talkback | opcional | leitor de tela para quem não enxerga bem: só desativar se ninguém usa | testado: TV TCL e Mi TV Stick
+com.google.android.youtube.tvmusic | opcional | YouTube Music: desativar se ninguém ouve música na TV | testado: Mi TV Stick
+com.google.android.play.games | opcional | Google Play Games: desativar se ninguém joga na TV | testado: Mi TV Stick
+com.google.android.videos | opcional | Google TV/Play Filmes: desativar se ninguém aluga filmes por ele | testado: Mi TV Stick
+com.google.android.tv | opcional | Canais ao vivo do Google: desativar se ninguém usa | testado: Mi TV Stick
+android | protegido | o próprio Android | Free My TV
+com.android.systemui | protegido | barra e menus do sistema | Free My TV
+com.android.tv.settings | protegido | configurações da TV | Free My TV
+com.google.android.gms | protegido | serviços do Google (login, Play Store, apps) | Free My TV
+com.google.android.gsf | protegido | serviços do Google | Free My TV
+com.android.vending | protegido | Play Store | Free My TV
+com.google.android.apps.mediashell | protegido | Chromecast embutido | Free My TV
+com.google.android.tv.remote.service | protegido | controle remoto pelo celular | Free My TV
+com.google.android.inputmethod.latin | protegido | teclado | Free My TV
+com.google.android.webview | protegido | WebView (muitos apps precisam) | Free My TV
+com.google.android.tv.googletvremotepairer | protegido | pareamento do controle | Free My TV
+app.prisma.tv | protegido | a tela inicial Prisma | Prisma

@@ -1,0 +1,2 @@
+com.mitv.videoplayer
+com.google.android.youtube.tv

@@ -1,0 +1,17 @@
+# Philco (placas Homwee / Changhong)
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+com.homwee.aipont | desativar | AI PONT: canais de propaganda e downloads de apps | Free My TV
+com.homwee.help | desativar | manual | Free My TV
+com.mediatek.tv.factorykey | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.testpq | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.overlay.tvcenter | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.overlay.tvsettings | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.homwee.overlay.tvservice | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.homwee.synckey | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.homwee.upgrade | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.homwee.dmt.upgrade | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.homwee.factory | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.homwee.chinstallapk | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.homwee.chtvmanager | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV
+com.mstar.android.tv.disclaimercustomization | protegido | sistema da TV (imagem, atualizações ou menu de fábrica) | Free My TV

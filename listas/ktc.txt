@@ -1,0 +1,20 @@
+# KTC (NextStar; MediaTek)
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+tv.anoki.acr.controller | desativar | Anoki ACR: observa o que passa na tela | Free My TV
+com.mediatek.tv.retaildemo | desativar | demonstração de loja | Free My TV
+com.electronic.manual | desativar | manual | Free My TV
+com.mediatek.tv.oneworld.tvcenter | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.tis | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.tv.agent | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.dtv.tvinput.dvbtuner | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.tv.oneworld.wizardkt | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.tv.settings | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.tv.systemupdater | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.extservice | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.dialservice | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.miracast | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.mediatek.tv.launcher.partner | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.ktc.serialport | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+com.ktc.tv.factory | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV
+ktc.factorymenu.ui | protegido | sistema da TV (TV ao vivo, configuração, atualizações ou menu de fábrica) | Free My TV

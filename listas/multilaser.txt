@@ -1,0 +1,19 @@
+# Multilaser (placas Expressluck / CVTE)
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+tv.anoki.acr.anokiacroptin | desativar | Anoki ACR: observa o que passa na tela | Free My TV
+fusion.android.tv.demo | desativar | demonstração de loja | Free My TV
+com.expressluck.tvhelpmanual | desativar | manual | Free My TV
+com.express.bt.autopair | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.mediatek.autopair | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.mediatek.hotkey.dispatcher | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.mediatek.android.tv.globalkeyoverlay | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.cltv.fast | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.mediatek.wwtv.mediaplayer | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.mediatek.androidbox | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.expressluck.facmenu | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.express.at.factory.factorymanager | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.at.factory.androidtvaidlservice | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.cvte.tv.at | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.cvte.tv.fac.aging | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV
+com.express.fac.test | protegido | sistema da TV (controle, TV ao vivo, mídia ou menu de fábrica) | Free My TV

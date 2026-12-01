@@ -1,0 +1,9 @@
+android
+com.android.systemui
+com.google.android.youtube.tv
+com.google.android.tvlauncher
+com.homwee.aipont
+com.homwee.promoapp
+com.homwee.remotehelper
+com.mediatek.algo
+com.homwee.tvhw

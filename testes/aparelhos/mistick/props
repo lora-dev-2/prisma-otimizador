@@ -1,0 +1,8 @@
+ro.serialno=MISTICK001
+ro.product.manufacturer=Xiaomi
+ro.product.brand=Xiaomi
+ro.product.model=MiTV-AESP0
+ro.build.version.release=9
+ro.build.version.sdk=28
+persist.sys.timezone=America/Sao_Paulo
+sys.boot_completed=1

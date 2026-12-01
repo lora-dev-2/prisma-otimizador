@@ -1,0 +1,9 @@
+Packages:
+  Package [com.homwee.tvhw] (1a2b3c):
+    userId=1000
+    requested permissions:
+      android.permission.INTERNET
+      android.permission.TV_INPUT_HARDWARE
+    install permissions:
+      android.permission.INTERNET: granted=true
+    User 0: installed=true hidden=false

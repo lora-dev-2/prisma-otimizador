@@ -1,0 +1,5 @@
+Packages:
+  Package [com.mitv.dream] (1):
+    requested permissions:
+      android.permission.INTERNET
+    User 0: installed=true

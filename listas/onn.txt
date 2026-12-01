@@ -1,0 +1,13 @@
+# onn (Walmart, Google TV)
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+com.onn.bluetoothconnect | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.onn.btpairoverlay | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.onn.updatenotification | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.gretzky.GlobalKey | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.gretzky.hwinfo | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.droidlogic | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.droidlogic.tv.settings | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.droidlogic.mictoggle | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.droidlogic.launcher.provider | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV
+com.droidlogic.android.tv.connecteddevices | protegido | sistema do aparelho (controle, botões, configurações) | Free My TV

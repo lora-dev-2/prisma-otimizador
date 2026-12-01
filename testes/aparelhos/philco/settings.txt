@@ -1,0 +1,4 @@
+secure default_input_method=null
+global window_animation_scale=1.0
+global transition_animation_scale=1.0
+global animator_duration_scale=1.0

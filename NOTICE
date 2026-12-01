@@ -1,0 +1,11 @@
+Prisma Otimizador
+Copyright (c) 2026 lora-dev-2. Licença MIT (ver LICENSE).
+
+As linhas de listas/*.txt com a fonte "Free My TV" vêm do projeto Free My TV
+(https://github.com/simbasjungles/free-my-tv), arquivo app/src/io/freemytv/HomeMode.java,
+versão 0e33f168b82f, distribuído sob a licença MIT (Copyright (c) os autores do Free My TV).
+As regras de proteção da guarda (peças do Android, menus de fábrica, nada da Amazon e os
+apps das entradas e do controle) também seguem as do Free My TV.
+
+As linhas com a fonte "testado: ..." vêm da otimização feita à mão numa TV TCL e num
+Mi TV Stick, ambos com Android 9.

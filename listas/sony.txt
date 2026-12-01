@@ -1,0 +1,39 @@
+# Sony BRAVIA
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+tv.samba.ssm | desativar | Samba TV: observa o que passa na tela | Free My TV
+com.qterics.da.product | desativar | suporte remoto | Free My TV
+com.sony.dtv.da.service | desativar | suporte remoto | Free My TV
+com.sonyericsson.idd.agent | desativar | estatísticas de uso | Free My TV
+com.sony.dtv.sonybugreportsys | desativar | envio de relatórios de erro | Free My TV
+com.sony.dtv.usercontext | desativar | dados para recomendações | Free My TV
+com.sony.dtv.promos | desativar | propaganda | Free My TV
+com.sony.dtv.sonyselect | desativar | propaganda | Free My TV
+com.sony.dtv.demosupport | desativar | demonstração de loja | Free My TV
+com.sony.dtv.demosystemsupport | desativar | demonstração de loja | Free My TV
+com.sony.dtv.multiscreendemo | desativar | demonstração de loja | Free My TV
+com.sony.dtv.tvinput.external | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.tvinput.hardwaremanager | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.tvinput.provider | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.tvinput.tuner | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.tvapi | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.tvx | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.sonysystemservice | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.sonyvendorservice | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.settingsprovider | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.braviasyncmenu | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.braviasyncservice | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.braviasyncsetting | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.panelsettings | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.audiooutput | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.acousticautocalibration | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.imeproxy | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.update | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.systemupdate | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.oadservice | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.otaurlprovisioning | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.upgradesetup | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.webapi.core | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.airplayapp | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.sony.dtv.homekit | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV
+com.vewd.core.service | protegido | sistema da Sony (entradas, TV ao vivo, controle, imagem, som ou atualizações) | Free My TV

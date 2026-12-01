@@ -1,0 +1,34 @@
+# Amazon Fire TV: o otimizador nunca mexe em nada com.amazon.* (regra da guarda); esta lista é informativa
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+com.amazon.tv.launcher | protegido | sistema do Fire TV | Free My TV
+com.amazon.firehomestarter | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.settings.v2 | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.settings.core | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.settings.mediatek | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.settingsprovider.configuration | protegido | sistema do Fire TV | Free My TV
+com.amazon.android.settings | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.quicksettings | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.quicksettings.ui | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.oobe | protegido | sistema do Fire TV | Free My TV
+com.amazon.device.blepa | protegido | sistema do Fire TV | Free My TV
+com.amazon.device.bluetoothpa | protegido | sistema do Fire TV | Free My TV
+com.amazon.device.bluetoothdfu | protegido | sistema do Fire TV | Free My TV
+com.amazon.autopairservice | protegido | sistema do Fire TV | Free My TV
+com.amazon.fireinputdevices | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.inputpreference.service | protegido | sistema do Fire TV | Free My TV
+com.amazon.franktvinput | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.livetv | protegido | sistema do Fire TV | Free My TV
+com.amazon.mediatek.livetv | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.channelscan | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.conditionalaccess | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.devicecontrol | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.devicecontrolsettings | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.routing | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.ime | protegido | sistema do Fire TV | Free My TV
+com.amazon.tv.keypolicymanager | protegido | sistema do Fire TV | Free My TV
+com.amazon.ftv.screensaver | protegido | sistema do Fire TV | Free My TV
+com.amazon.device.software.ota | protegido | sistema do Fire TV | Free My TV
+com.amazon.webview.chromium | protegido | sistema do Fire TV | Free My TV
+com.amazon.venezia | protegido | sistema do Fire TV | Free My TV
+amazon.fireos | protegido | sistema do Fire TV | Free My TV

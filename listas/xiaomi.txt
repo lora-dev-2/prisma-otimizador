@@ -1,0 +1,22 @@
+# Xiaomi (Mi TV Stick, Mi Box, TVs Xiaomi)
+# pacote | tipo | motivo (português simples) | fonte
+# tipo: desativar (recomendado), opcional (depende do uso), protegido (nunca mexer)
+com.miui.tv.analytics | desativar | estatísticas da Xiaomi | testado: Mi TV Stick
+com.mitv.tvhome.michannel | desativar | canais de propaganda da Xiaomi | testado: Mi TV Stick
+com.xiaomi.statistic | desativar | estatísticas da Xiaomi | Free My TV
+com.mitv.tvhome.mitvplus | desativar | Mi TV+ (canais de propaganda) | Free My TV
+com.xm.webcontent | desativar | conteúdo de propaganda | Free My TV
+com.xiaomi.android.tvsetup.partnercustomizer | protegido | desativar pode causar reset de fábrica | testado: Mi TV Stick
+mitv.service | protegido | serviço do sistema da Xiaomi | testado: Mi TV Stick
+com.xiaomi.mitv.updateservice | protegido | atualizações do sistema | testado: Mi TV Stick
+com.mitv.milinkservice | protegido | espelhamento e serviços da Xiaomi | testado: Mi TV Stick
+com.mi.bluetooth | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+com.mitv.livetv.ci_mediatek | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+com.xiaomi.tvqs.overseas | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+com.mitv.tvlock | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+com.mitv.overseaservice | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+com.xiaomi.mitv.tvmanager | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+com.xiaomi.wfdsinkhelperservice | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+com.xiaomi.mitv.smartshare | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+android.autoinstalls.config.xiaomi.amelie | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV
+com.xiaomi.mitv.tvplayer | protegido | sistema da Xiaomi (controle, TV ao vivo, configurações rápidas, entradas) | Free My TV

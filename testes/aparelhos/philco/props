@@ -1,0 +1,8 @@
+ro.serialno=PHILCO01
+ro.product.manufacturer=Philco
+ro.product.brand=Philco
+ro.product.model=PTV55
+ro.build.version.release=11
+ro.build.version.sdk=30
+persist.sys.timezone=America/Sao_Paulo
+sys.boot_completed=1
